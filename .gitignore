@@ -1,0 +1,10 @@
+# Ignore compiled binaries
+*.exe
+*.o
+*.out
+chess_engine
+
+# Ignore IDE specific folders
+.vscode/
+.vs/
+cmake-build-debug/
